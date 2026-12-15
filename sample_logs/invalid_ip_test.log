@@ -1,0 +1,2 @@
+Dec 15 09:00:01 server sshd[2001]: Failed password for admin from 999.999.999.999 port 50122 ssh2
+Dec 15 09:00:05 server sshd[2002]: Failed password for root from 192.168.1.50 port 50123 ssh2
